@@ -1,0 +1,25 @@
+{
+  "name": "auth-lab",
+  "version": "2.0.0",
+  "description": "Зертханалық жұмыс №9-10: Аутентификация және авторизация (Express + JWT + bcrypt + PostgreSQL)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "db:init": "node db/init.js"
+  },
+  "keywords": ["auth", "jwt", "express", "postgresql", "lab"],
+  "author": "Student",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
